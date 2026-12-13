@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>اتصل بنا | كافيه النموذج</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <p class="logo">كافيه النموذج</p>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="about.html">من نحن</a>
+      <a href="contact.html" class="active">اتصل بنا</a>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h1>اتصل بنا</h1>
+      <form id="contact-form" novalidate>
+        <label for="name">الاسم</label>
+        <input type="text" id="name">
+        <label for="email">البريد الإلكتروني</label>
+        <input type="email" id="email">
+        <label for="subject">الموضوع</label>
+        <input type="text" id="subject">
+        <label for="message">الرسالة</label>
+        <textarea id="message" rows="5"></textarea>
+        <button type="submit" class="button">إرسال</button>
+        <p id="result" role="status"></p>
+      </form>
+    </section>
+    <section>
+      <h2>زورونا</h2>
+      <ul>
+        <li>العنوان: الحلة - عنوان تجريبي</li>
+        <li>الهاتف: <span dir="ltr">0770 000 0000</span></li>
+        <li>الدوام: يومياً من 9 صباحاً إلى 11 مساءً</li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <p>الحلة - عنوان تجريبي | <span dir="ltr">0770 000 0000</span></p>
+    <p>مشروع دراسي - البيانات تجريبية</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
